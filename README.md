@@ -11,7 +11,7 @@ I'm currently working as a **Backend Developer** at **HOTEL LINK**, where I focu
 I'm passionate about backend architecture, performance optimization, and writing clean, maintainable code. For me, programming isn't just about making things work — it's about crafting solutions that are elegant, robust, and meaningful.
 
 - 👨‍💻 All of my project DEMOs are available on [**LINKEDIN**](https://www.linkedin.com/in/npb-truong-2b79a2247/recent-activity/videos/)
-- 💬 Ask me about **Laravel, Drupal, PHP, HTML/CSS/JS, Bootstrap**
+- 💬 Ask me about **Laravel, Filamentphp, Drupal, PHP, HTML/CSS/JS, Bootstrap**
 - 📫 Reach me at **npbtruong@gmail.com**
 
 <br clear="right"/>
